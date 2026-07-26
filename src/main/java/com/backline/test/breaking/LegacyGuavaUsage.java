@@ -1,6 +1,6 @@
 package com.backline.test.breaking;
 
-import com.google.common.base.Objects;
+import com.google.common.base.MoreObjects;
 import com.google.common.collect.ImmutableList;
 import com.google.common.cache.CacheBuilder;
 import com.google.common.cache.CacheLoader;
@@ -27,7 +27,7 @@ public class LegacyGuavaUsage {
     public String toString() {
         // Objects.toStringHelper() was removed in Guava 21.0
         // Replaced by MoreObjects.toStringHelper() in Guava 18.0+
-        return Objects.toStringHelper(this)
+        return MoreObjects.toStringHelper(this)
                 .add("name", name)
                 .add("value", value)
                 .toString();
